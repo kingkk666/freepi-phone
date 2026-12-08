@@ -25,7 +25,8 @@ jobs:
             -scheme FreePiPhone \
             -configuration Release \
             -sdk iphoneos \
-            -derivedDataPath build \
+            -destination 'generic/platform=iOS' \
+            -archivePath out/FreePiPhone.xcarchive \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
@@ -34,7 +35,7 @@ jobs:
       - name: 打成 ipa
         run: |
           mkdir -p out/Payload
-          cp -R build/Build/Products/Release-iphoneos/FreePiPhone.app out/Payload/
+          cp -R out/FreePiPhone.xcarchive/Products/Applications/FreePiPhone.app out/Payload/
           cd out && zip -qry FreePiPhone.ipa Payload
           ls -lh FreePiPhone.ipa
 
