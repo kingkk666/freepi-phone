@@ -67,9 +67,7 @@ struct SettingsView: View {
                 } header: {
                     Text("广告")
                 } footer: {
-                    Text(showAds
-                         ? "广告显示并正常请求，可正常使用免费额度。"
-                         : "已关闭：不请求广告、不显示广告位，免费额度照常可用。")
+                    Text("广告让 FreePi 保持免费。")
                 }
             }
             .navigationTitle("设置")
