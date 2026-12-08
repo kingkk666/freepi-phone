@@ -31,6 +31,7 @@ targets:
         INFOPLIST_KEY_NSFaceIDUsageDescription: 用于本地校验身份
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
         SUPPORTS_MACCATALYST: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
     info:
       path: FreePiPhone/Resources/Info.plist
       properties:
