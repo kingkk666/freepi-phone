@@ -36,6 +36,8 @@ targets:
       path: FreePiPhone/Resources/Info.plist
       properties:
         CFBundleDisplayName: FreePi小金鱼
+        CFBundleShortVersionString: "1.0.3"
+        CFBundleVersion: "103"
         UILaunchScreen: {}
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
