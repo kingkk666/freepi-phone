@@ -52,7 +52,8 @@ struct SettingsView: View {
 
                 // 5 关于
                 Section("关于") {
-                    LabeledContent("版本", value: "0.1.0（一期）")
+                    LabeledContent("基于版本", value: "0.3.6-b9b2014")
+                    LabeledContent("自定义版本", value: "1.0.3")
                     LabeledContent("构建", value: "FreePi 手机版 · 个人自用")
                 }
 
